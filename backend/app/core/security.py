@@ -1,5 +1,5 @@
 from datetime import datetime, timedelta
-from typing import Optional
+from typing import Optional,Any
 from jose import jwt
 from passlib.context import CryptContext
 from app.core.config import settings
@@ -16,7 +16,7 @@ def get_password_hash(password: str) -> str:
     """Generate a bcrypt hash for a given password."""
     return pwd_context.hash(password)
 
-def create_access_token(subject: str | any, expires_delta: Optional[timedelta] = None) -> str:
+def create_access_token(subject: str | Any, expires_delta: Optional[timedelta] = None) -> str:
     """
     Generate a JWT token.
     'subject' is typically the User ID.
