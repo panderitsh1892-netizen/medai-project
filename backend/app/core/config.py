@@ -23,6 +23,13 @@ class Settings(BaseSettings):
     REDIS_HOST: str = "localhost"
     REDIS_PORT: str = "6379"
 
+    # Qdrant Settings
+    QDRANT_HOST: str = "localhost"
+    QDRANT_PORT: int = 6333
+
+    # Gemini API Key (Loaded from environment or .env)
+    GEMINI_API_KEY: str = ""
+
 
     @property
     def async_database_uri(self) -> str:
