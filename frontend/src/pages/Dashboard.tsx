@@ -1,8 +1,6 @@
-import { useAuth } from "../context/AuthContext";
 import FileUpload from "../components/FileUpload";
 
 export default function Dashboard() {
-  const { token } = useAuth();
 
   return (
     <div className="space-y-6">
